@@ -1,0 +1,204 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.banner{
+    width:100%;
+    max-height:300px;
+    object-fit:cover;
+    display:block;
+    border-radius:10px;
+}
+
+body{
+    font-family:'Anton',sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    background:white;
+    margin:25px;
+    padding:20px;
+    border-radius:10px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#0d6efd;
+}
+
+/*=========================
+TIPOGRAFÍA
+==========================*/
+
+.parrafo1,
+.parrafo2{
+
+    font-family:'Anton',sans-serif;
+    font-size:18px;
+    font-style:normal;
+    font-weight:400;
+
+    text-align:justify;
+    text-align-last:center;
+
+    text-indent:40px;
+
+    letter-spacing:1px;
+    word-spacing:5px;
+    line-height:1.8;
+
+    text-decoration:none;
+
+    margin-bottom:20px;
+}
+
+/*=========================
+LISTA
+==========================*/
+
+.categorias{
+
+    list-style-type:square;
+    padding-left:30px;
+}
+
+.categorias li{
+
+    padding:8px;
+    margin:5px;
+    background:#d9ecff;
+    border-left:6px solid #0d6efd;
+}
+
+/*=========================
+TABLA
+==========================*/
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+
+    background:#0d6efd;
+    color:white;
+}
+
+table th,
+table td{
+
+    border:1px solid black;
+    padding:12px;
+    text-align:center;
+}
+
+/*=========================
+MODELO DE CAJAS
+==========================*/
+
+.dato{
+
+    background:#fff8dc;
+
+    padding:30px;
+
+    border:5px dashed orange;
+
+    margin:30px;
+
+    border-radius:20px;
+}
+
+/*=========================
+OVERFLOW
+==========================*/
+
+.overflow{
+
+    width:300px;
+    height:150px;
+
+    border:2px solid black;
+
+    overflow:auto;
+
+    padding:15px;
+}
+
+/*=========================
+WHITE SPACE
+==========================*/
+
+.normal{
+
+    white-space:normal;
+
+    border:1px solid blue;
+
+    margin-bottom:20px;
+
+    padding:15px;
+}
+
+.pre{
+
+    white-space:pre;
+
+    border:1px solid red;
+
+    padding:15px;
+}
+
+/*=========================
+VERTICAL ALIGN
+==========================*/
+
+.vertical td{
+
+    height:120px;
+}
+
+.top{
+
+    vertical-align:top;
+}
+
+.middle{
+
+    vertical-align:middle;
+}
+
+.bottom{
+
+    vertical-align:bottom;
+}
+
+/*=========================
+COLAPSO DE MÁRGENES
+==========================*/
+
+.caja1,
+.caja2{
+
+    background:#b3e5fc;
+
+    padding:20px;
+
+    margin-top:50px;
+
+    margin-bottom:50px;
+
+    border:2px solid #0288d1;
+}
